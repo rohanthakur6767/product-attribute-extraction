@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "description": "Controlled vocabulary and label types for the product attribute extraction dataset.",
+  "attributes": {
+    "category": {
+      "type": "single",
+      "values": ["bridesmaid dress", "prom gown", "wedding dress", "cocktail dress", "evening gown", "formal dress", "homecoming dress", "mother of the bride dress", "quinceanera gown", "reception dress"]
+    },
+    "silhouette": {
+      "type": "single",
+      "values": ["a-line", "ball gown", "mermaid", "trumpet", "sheath", "fit-and-flare", "empire", "column", "fitted", "princess"]
+    },
+    "fabric": {
+      "type": "single",
+      "values": ["chiffon", "satin", "tulle", "lace", "velvet", "jersey", "sequin", "organza", "crepe", "taffeta", "mikado", "silk", "glitter", "georgette"]
+    },
+    "neckline": {
+      "type": "single",
+      "values": ["v-neck", "sweetheart", "illusion", "off-shoulder", "one-shoulder", "square", "halter", "strapless", "scoop", "bateau", "high-neck", "plunging", "cowl"]
+    },
+    "sleeve": {
+      "type": "single",
+      "values": ["sleeveless", "cap sleeves", "long sleeves", "short sleeves", "puff sleeves", "three-quarter sleeves", "spaghetti straps", "bell sleeves", "flutter sleeves"]
+    },
+    "length": {
+      "type": "single",
+      "values": ["floor length", "tea length", "knee length", "midi", "mini", "short", "high-low", "ankle length"]
+    },
+    "embellishment": {
+      "type": "multi",
+      "note": "Semi-open set. Common values listed; new construction/decoration details may be added consistently.",
+      "values": ["pleated bodice", "corset bodice", "corset back", "lace-up back", "ruched waist", "ruched bodice", "beaded waist", "beaded bodice", "beaded neckline", "beading", "sequin detail", "feather trim", "floral embroidery", "floral applique", "lace appliqué", "scalloped hem", "scalloped neckline", "layered skirt", "tiered skirt", "open back", "keyhole back", "keyhole neckline", "cowl back", "cutout", "side slit", "high slit", "draped", "draped bodice", "sweep train", "chapel train", "bow", "sash", "ruffles", "rhinestone waist", "fringe", "fringe hem", "illusion back", "illusion sleeves", "peplum"]
+    },
+    "color": {
+      "type": "multi",
+      "note": "Open vocabulary — free-text color names, extracted via gazetteer at inference time.",
+      "values": "open"
+    }
+  },
+  "null_policy": {
+    "single_value": "null when the attribute is not stated in the text",
+    "multi_value": "empty array [] when the attribute is not stated in the text"
+  }
+}
