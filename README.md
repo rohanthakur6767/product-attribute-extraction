@@ -91,7 +91,7 @@ python -m attrex.train
 python -m attrex.evaluate
 
 # 4. Serve the API
-uvicorn attrex.api:app --reload
+python -m uvicorn attrex.api:app --reload
 #    -> interactive docs at http://127.0.0.1:8000/docs
 
 # 5. Run the tests

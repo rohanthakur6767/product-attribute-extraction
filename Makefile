@@ -13,7 +13,7 @@ evaluate:
 	python -m attrex.evaluate
 
 serve:
-	uvicorn attrex.api:app --reload
+	python -m uvicorn attrex.api:app --reload
 
 test:
 	pytest -q
