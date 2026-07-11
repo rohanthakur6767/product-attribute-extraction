@@ -1,3 +1,9 @@
+"""FastAPI service exposing POST /extract.
+
+Run:
+    python -m uvicorn attrex.api:app --reload
+Then open http://127.0.0.1:8000/docs for the interactive documentation.
+"""
 
 from typing import Dict, List, Optional
 
