@@ -72,7 +72,6 @@ data/
 docs/
   TAXONOMY.md           # labeling rules (how ambiguous cases are resolved)
   EVALUATION.md         # generated metrics + failure analysis
-  DEMO.md               # demo-recording script
 scripts/demo.py         # run the model over the brief's sample inputs
 tests/test_pipeline.py  # unit + API tests
 ```
@@ -218,4 +217,4 @@ The pipeline is deliberately modular (`model.py` is swappable without touching
 | `POST /extract` API | `attrex/api.py` |
 | Evaluation (accuracy + F1 + failures) | `attrex/evaluate.py` → `docs/EVALUATION.md` |
 | Documentation | this README + `docs/TAXONOMY.md` |
-| Demo recording | script in `docs/DEMO.md` |
+| Demo recording | provided as a video link with the submission |
